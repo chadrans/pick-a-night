@@ -75,24 +75,14 @@ h1 small{font-family:var(--sc);font-size:.28em;letter-spacing:.28em;color:var(--
 .gone::after{content:"";position:absolute;inset:0;opacity:.5;background:linear-gradient(to top right,transparent calc(50% - .8px),currentColor calc(50% - .8px),currentColor calc(50% + .8px),transparent calc(50% + .8px))}
 .gone .c{opacity:.4}
 
-/* key */
-.key{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:.35em 1.5em;margin-top:calc(var(--u)*5.5);color:var(--on-dark);font-style:italic;font-size:max(13px,calc(var(--u)*2.9))}
-.key li{white-space:nowrap}
-.sw{display:inline-block;width:1.15em;height:.8em;margin-right:.45em;vertical-align:-.06em;border-radius:2px}
-.sw.free{background:var(--free-bg);box-shadow:inset 0 0 0 1.5px var(--free)}
-.sw.busy{background:var(--busy-bg);box-shadow:inset 0 0 0 1.5px var(--busy)}
-.sw.ours{background:#7a1c2c;box-shadow:inset 0 0 0 1.5px var(--gold-hi)}
-.sw.maybe{background:var(--maybe-bg);box-shadow:inset 0 0 0 1.5px var(--maybe)}
-.sw.tbd{background:var(--cell);outline:1px dashed var(--tbd);outline-offset:-3px}
 
 /* the room */
-.room{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:calc(var(--u)*7);margin-top:calc(var(--u)*9);padding:0 2%;border-bottom:1px solid rgba(201,163,90,.22)}
+.room{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:calc(var(--u)*7);margin-top:calc(var(--u)*11);padding:0 2%;border-bottom:1px solid rgba(201,163,90,.22)}
 .books{width:clamp(78px,19vw,140px);height:auto;display:block}
 .heater{position:relative;display:block;width:clamp(170px,44vw,280px);background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent;color:inherit;font:inherit}
 .heater:focus-visible{outline:1.5px dashed var(--gold);outline-offset:6px;border-radius:6px}
 .heater svg{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 0 10px rgba(255,190,110,.12))}
 .say{position:absolute;top:-4%;left:0;right:0;text-align:center;font-family:var(--display);font-style:italic;color:var(--parch);font-size:max(14px,calc(var(--u)*3.6));opacity:0;pointer-events:none}
-.note{text-align:center;margin-top:calc(var(--u)*3.2);font-family:var(--display);font-style:italic;color:var(--on-dark-dim);font-size:max(13px,calc(var(--u)*3))}
 
 /* radiator bits */
 .shake{transform-box:fill-box;transform-origin:50% 100%;animation:rattle 7s infinite}
@@ -216,13 +206,6 @@ h1 small{font-family:var(--sc);font-size:.28em;letter-spacing:.28em;color:var(--
     </div>
   </div>
 
-  <ul class="key">
-    <li><i class="sw free"></i>free</li>
-    <li><i class="sw busy"></i>spoken for</li>
-    <li><i class="sw ours"></i>with you</li>
-    <li><i class="sw maybe"></i>maybe</li>
-    <li><i class="sw tbd"></i>tbd &middot; ink still drying</li>
-  </ul>
 
   <section class="room">
     <svg class="books" viewBox="0 0 130 150" aria-hidden="true">
@@ -289,7 +272,6 @@ h1 small{font-family:var(--sc);font-size:.28em;letter-spacing:.28em;color:var(--
       </svg>
     </button>
   </section>
-  <p class="note">the radiator is broken. bring a scarf.</p>
 </div>
 
 <div class="sky" aria-hidden="true">
